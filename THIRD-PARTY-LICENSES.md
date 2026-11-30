@@ -1736,8 +1736,8 @@ Used by:
 
 Used by:
 
-- [zerocopy-derive 0.8.65](https://github.com/google/zerocopy)
-- [zerocopy 0.8.65](https://github.com/google/zerocopy)
+- [zerocopy-derive 0.8.66](https://github.com/google/zerocopy)
+- [zerocopy 0.8.66](https://github.com/google/zerocopy)
 
 ````text
                                  Apache License
@@ -2372,7 +2372,7 @@ Used by:
 - [spm_precompiled 0.1.4](https://github.com/huggingface/spm_precompiled)
 - [subtp 0.2.0](https://github.com/mochi-neko/subtp)
 - [tokenizers 0.23.2](https://github.com/huggingface/tokenizers)
-- [zune-core 0.5.3](https://github.com/etemesi254/zune-image)
+- [zune-core 0.5.4](https://github.com/etemesi254/zune-image)
 - [zune-jpeg 0.5.15](https://github.com/etemesi254/zune-image/tree/dev/crates/zune-jpeg)
 
 ````text
@@ -2582,7 +2582,7 @@ Used by:
 
 Used by:
 
-- [ipnet 2.12.2](https://github.com/krisprice/ipnet)
+- [ipnet 2.12.3](https://github.com/krisprice/ipnet)
 
 ````text
                                  Apache License
@@ -6380,7 +6380,7 @@ limitations under the License.
 
 Used by:
 
-- [ahash 0.8.14](https://github.com/tkaitchuck/ahash)
+- [ahash 0.8.15](https://github.com/tkaitchuck/ahash)
 - [arc-swap 1.9.5](https://github.com/vorner/arc-swap)
 - [atomic-waker 1.1.2](https://github.com/smol-rs/atomic-waker)
 - [autocfg 1.5.1](https://github.com/cuviper/autocfg)
@@ -6389,7 +6389,7 @@ Used by:
 - [base64 0.23.1](https://github.com/marshallpierce/rust-base64)
 - [bitflags 1.3.2](https://github.com/bitflags/bitflags)
 - [bitflags 2.13.2](https://github.com/bitflags/bitflags)
-- [cc 1.11.3](https://github.com/rust-lang/cc-rs)
+- [cc 1.12.0](https://github.com/rust-lang/cc-rs)
 - [cfg-if 1.0.5](https://github.com/rust-lang/cfg-if)
 - [cmake 0.1.58](https://github.com/rust-lang/cmake-rs)
 - [core-foundation-sys 0.8.7](https://github.com/servo/core-foundation-rs)
@@ -6407,7 +6407,7 @@ Used by:
 - [evmap 11.0.0](https://github.com/jonhoo/evmap.git)
 - [fastrand 2.5.0](https://github.com/smol-rs/fastrand)
 - [filetime 0.2.30](https://github.com/alexcrichton/filetime)
-- [find-msvc-tools 0.1.15](https://github.com/rust-lang/cc-rs)
+- [find-msvc-tools 0.1.16](https://github.com/rust-lang/cc-rs)
 - [flate2 1.1.11](https://github.com/rust-lang/flate2-rs)
 - [fnv 1.0.7](https://github.com/servo/rust-fnv)
 - [form_urlencoded 1.2.3](https://github.com/servo/rust-url)
@@ -7116,7 +7116,7 @@ Used by:
 - [hybrid-array 0.4.15](https://github.com/RustCrypto/hybrid-array)
 - [password-hash 0.6.1](https://github.com/RustCrypto/traits)
 - [phc 0.6.1](https://github.com/RustCrypto/formats)
-- [sha2 0.11.1](https://github.com/RustCrypto/hashes)
+- [sha2 0.11.3](https://github.com/RustCrypto/hashes)
 - [signature 2.2.0](https://github.com/RustCrypto/traits/tree/master/signature)
 
 ````text
@@ -9268,7 +9268,7 @@ limitations under the License.
 
 Used by:
 
-- [allocator-api2 0.2.21](https://github.com/zakarumych/allocator-api2)
+- [allocator-api2 0.2.22](https://github.com/zakarumych/allocator-api2)
 - [anyhow 1.0.105](https://github.com/dtolnay/anyhow)
 - [aws-lc-sys 0.47.0](https://github.com/aws/aws-lc-rs)
 - [cxx-build 1.0.205](https://github.com/dtolnay/cxx)
@@ -11344,7 +11344,7 @@ THE SOFTWARE.
 
 Used by:
 
-- [sysinfo 0.40.4](https://github.com/GuillaumeGomez/sysinfo)
+- [sysinfo 0.40.5](https://github.com/GuillaumeGomez/sysinfo)
 
 ````text
 The MIT License (MIT)
