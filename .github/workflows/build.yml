@@ -68,7 +68,7 @@ jobs:
       - uses: subosito/flutter-action@1a449444c387b1966244ae4d4f8c696479add0b2
         with:
           channel: 'stable'
-          flutter-version: '3.50.0'
+          flutter-version: '3.50.1'
 
       - name: Run Flutter QA
         run: |
@@ -124,7 +124,7 @@ jobs:
       - uses: subosito/flutter-action@1a449444c387b1966244ae4d4f8c696479add0b2
         with:
           channel: 'stable'
-          flutter-version: '3.50.0'
+          flutter-version: '3.50.1'
 
       - name: Install Linux build dependencies
         if: matrix.target == 'linux'
